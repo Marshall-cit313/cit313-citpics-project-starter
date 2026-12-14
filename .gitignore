@@ -15,5 +15,6 @@ __pycache__/
 # Editor and OS files
 .vscode/*
 !.vscode/tasks.json
+!.vscode/extensions.json
 .DS_Store
 Thumbs.db

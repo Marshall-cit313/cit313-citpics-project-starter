@@ -4,7 +4,10 @@
     {
       "label": "Run Flask",
       "type": "shell",
-      "command": "python3 -m flask --app app run --debug --host=0.0.0.0 --port=3000",
+      "command": "python3 -m flask --app app run --debug --port 3000",
+      "windows": {
+        "command": "py -m flask --app app run --debug --port 3000"
+      },
       "problemMatcher": [],
       "presentation": {
         "panel": "dedicated",
@@ -15,7 +18,10 @@
     {
       "label": "Install Flask",
       "type": "shell",
-      "command": "pip install -r requirements.txt",
+      "command": "python3 -m pip install -r requirements.txt",
+      "windows": {
+        "command": "py -m pip install -r requirements.txt"
+      },
       "problemMatcher": [],
       "presentation": {
         "panel": "dedicated",
@@ -26,6 +32,9 @@
       "label": "Reset Database",
       "type": "shell",
       "command": "python3 -m flask --app app init-db",
+      "windows": {
+        "command": "py -m flask --app app init-db"
+      },
       "problemMatcher": [],
       "presentation": {
         "panel": "dedicated",
