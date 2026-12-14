@@ -1,0 +1,19 @@
+# The SQLite database file. schema.sql is what you commit; everyone rebuilds from it.
+instance/
+
+# Uploaded photos (keep the folder, not the files)
+static/uploads/*
+!static/uploads/.gitkeep
+!static/uploads/sample-*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Editor and OS files
+.vscode/*
+!.vscode/tasks.json
+.DS_Store
+Thumbs.db

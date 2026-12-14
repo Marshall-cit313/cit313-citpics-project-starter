@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Log in | CITPics{% endblock %}
+
+{% block content %}
+{# TODO: replace with your Bootstrap Project's login page. Keep method="post". #}
+<div style="max-width: 480px;">
+  <h1 class="mb-4">Log in</h1>
+  {% if error %}<div class="alert alert-danger">{{ error }}</div>{% endif %}
+  <form method="post" action="{{ url_for('login') }}">
+    <div class="mb-3">
+      <label for="email" class="form-label">Email</label>
+      <input type="email" class="form-control" id="email" name="email" value="{{ request.form.email }}" required>
+    </div>
+    <div class="mb-3">
+      <label for="password" class="form-label">Password</label>
+      <input type="password" class="form-control" id="password" name="password" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Log in</button>
+  </form>
+</div>
+{% endblock %}
